@@ -145,3 +145,4 @@
 | 143 | [GCD of Two](./GeeksForGeeks/Basic/GCD%20of%20Two) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/gcd-of-two-numbers3459/1) | Basic | 12 Oct 2026 | 08:32 pm |
 | 144 | [Prime Number](./GeeksForGeeks/Easy/Prime%20Number) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/prime-number2314/1) | Easy | 13 Oct 2026 | 09:54 am |
 | 145 | [Count Digits in Number](./GeeksForGeeks/Easy/Count%20Digits%20in%20Number) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/count-total-digits-in-a-number/1) | Easy | 13 Oct 2026 | 10:02 am |
+| 146 | [Find the Number of Good Pairs I](./LeetCode/Easy/Find%20the%20Number%20of%20Good%20Pairs%20I) | [LeetCode](https://leetcode.com/problems/find-the-number-of-good-pairs-i/) | Easy | 07 Dec 2026 | 11:48 am |
